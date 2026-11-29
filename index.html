@@ -25,7 +25,7 @@
         }
 
         .container {
-            max-width: 800px;
+            max-width: 850px;
             margin: 0 auto;
             padding: 20px;
         }
@@ -109,10 +109,15 @@
             background: white;
             border-radius: 15px;
             padding: 30px;
-            margin-bottom: 25px;
+            margin-bottom: 30px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.06);
             border-left: 8px solid var(--cyan);
             position: relative;
+        }
+
+        /* Aksen khusus untuk bagian UAS */
+        .category-section.uas-section {
+            border-left-color: var(--yellow);
         }
 
         .category-title {
@@ -127,6 +132,10 @@
             color: var(--navy);
         }
 
+        .category-section.uas-section .category-title {
+            border-bottom-color: var(--yellow);
+        }
+
         .section-desc {
             color: #475569;
             margin-bottom: 25px;
@@ -135,15 +144,15 @@
 
         .grid-menu {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
         }
 
         .card {
             background-color: white;
             border: 2px solid #e2e8f0;
             border-radius: 15px;
-            padding: 30px 20px;
+            padding: 25px 18px;
             text-decoration: none;
             color: var(--text-dark);
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
@@ -165,10 +174,19 @@
             transition: height 0.3s, background-color 0.3s;
         }
 
+        .card.uas-card::before {
+            background-color: var(--yellow);
+        }
+
         .card:hover {
             transform: translateY(-8px);
             box-shadow: 0 15px 25px rgba(0, 214, 216, 0.15);
             border-color: var(--cyan);
+        }
+
+        .card.uas-card:hover {
+            box-shadow: 0 15px 25px rgba(255, 211, 0, 0.2);
+            border-color: var(--yellow);
         }
 
         .card:hover::before {
@@ -176,9 +194,13 @@
             background-color: var(--yellow);
         }
 
+        .card.uas-card:hover::before {
+            background-color: var(--navy);
+        }
+
         .card-icon {
-            font-size: 3.5rem;
-            margin-bottom: 15px;
+            font-size: 3.2rem;
+            margin-bottom: 12px;
             transition: transform 0.3s;
         }
 
@@ -188,13 +210,13 @@
 
         .card h3 { 
             margin: 0 0 10px 0; 
-            font-size: 1.3rem; 
+            font-size: 1.25rem; 
             color: var(--navy); 
         }
         
         .card p { 
-            margin: 0 0 25px 0; 
-            font-size: 0.95rem; 
+            margin: 0 0 22px 0; 
+            font-size: 0.92rem; 
             color: #64748b; 
         }
 
@@ -202,18 +224,29 @@
             background-color: var(--cyan);
             color: var(--navy);
             font-weight: bold;
-            padding: 12px 20px;
+            padding: 12px 18px;
             border-radius: 8px;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            font-size: 0.9rem;
+            letter-spacing: 0.8px;
             transition: all 0.3s;
             margin-top: auto;
+        }
+
+        .card.uas-card .btn-mulai {
+            background-color: var(--yellow);
+            color: var(--navy);
         }
 
         .card:hover .btn-mulai {
             background-color: var(--navy);
             color: var(--yellow);
             box-shadow: 0 4px 10px rgba(2, 32, 80, 0.2);
+        }
+
+        .card.uas-card:hover .btn-mulai {
+            background-color: var(--navy);
+            color: var(--cyan);
         }
     </style>
 </head>
@@ -228,26 +261,58 @@
             <div class="ruang-title">Ruang Belajar Kelas 6</div>
         </div>
 
-        <!-- Sesi Utama: Prediksi UTS -->
+        <!-- Sesi 1: Latihan Harian & UTS -->
         <div class="category-section">
-            <h2 class="category-title">Latihan soal Matematika Kelas 6 </h2>
-            <p class="section-desc">Halo Kelas 6! Yuk, siapkan dirimu untuk melihat seberapa paham materi yang telah dipelajari </p>
+            <h2 class="category-title">📚 Latihan Bab & Persiapan UTS</h2>
+            <p class="section-desc">Halo Kelas 6! Yuk, mantapkan pemahaman konsep dasar melalui latihan per bab dan simulasi UTS.</p>
             
             <div class="grid-menu">
                 <!-- Tombol Paket 1 -->
                 <a href="paket-1.html" class="card">
                     <div class="card-icon">🧩</div>
-                    <h3>Latihan Bab 1 Bilangan dan Desimal </h3>
-                    <p>Latihan soal cerita seru dan pemecahan masalah matematika.</p>
-                    <div class="btn-mulai">Mulai uji pemahaman </div>
+                    <h3>Latihan Bab 1: Bilangan & Desimal</h3>
+                    <p>Latihan soal cerita seru dan pemecahan masalah operasi pecahan serta desimal.</p>
+                    <div class="btn-mulai">Mulai Uji Pemahaman</div>
                 </a>
                 
                 <!-- Tombol Paket 2 -->
                 <a href="paket-2.html" class="card">
                     <div class="card-icon">🚀</div>
                     <h3>Prediksi UTS - Paket 1</h3>
-                    <p>Latihan soal cerita seru dan pemecahan masalah matematika.</p>
-                    <div class="btn-mulai">Mulai Paket 1</div>
+                    <p>Simulasi soal tengah semester untuk menguji ketelitian dan kecepatan berhitung.</p>
+                    <div class="btn-mulai">Mulai UTS Paket 1</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Sesi 2: Prediksi UAS (Paket 1, 2, dan 3) -->
+        <div class="category-section uas-section">
+            <h2 class="category-title">🏆 Prediksi UAS Matematika Kelas 6</h2>
+            <p class="section-desc">Siap menghadapi Ujian Akhir Semester? Taklukkan ketiga paket prediksi berikut untuk meraih nilai maksimal!</p>
+            
+            <div class="grid-menu">
+                <!-- Tombol UAS Paket 1 -->
+                <a href="paket-3.html" class="card uas-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Prediksi UAS - Paket 1</h3>
+                    <p>Penguatan konsep dasar dan latihan soal pemahaman materi semester.</p>
+                    <div class="btn-mulai">Mulai UAS Paket 1</div>
+                </a>
+
+                <!-- Tombol UAS Paket 2 -->
+                <a href="paket-4.html" class="card uas-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Prediksi UAS - Paket 2</h3>
+                    <p>Latihan soal aplikasi, penalaran visual, dan soal cerita tingkat menengah.</p>
+                    <div class="btn-mulai">Mulai UAS Paket 2</div>
+                </a>
+
+                <!-- Tombol UAS Paket 3 -->
+                <a href="paket-5.html" class="card uas-card">
+                    <div class="card-icon">👑</div>
+                    <h3>Prediksi UAS - Paket 3</h3>
+                    <p>Tantangan soal HOTS dan pemecahan masalah kompleks siap ujian.</p>
+                    <div class="btn-mulai">Mulai UAS Paket 3</div>
                 </a>
             </div>
         </div>
