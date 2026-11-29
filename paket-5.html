@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>CBT Prediksi UAS Paket 3 - Matematika Kelas 6 | VisualMath.Lim</title>
+<style>
+:root{--navy:#022050;--cyan:#00d6d8;--yel:#ffd300;--bg:#f2f8fb;--card:#fff;--tx:#15233d;--bd:#d5e3ec;--mut:#64748b;--head:#022050}
+@media(prefers-color-scheme:dark){:root{--bg:#07142e;--card:#0d2147;--tx:#e8f1fb;--bd:#1d3a6b;--mut:#94a3b8;--head:#ffd300}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;min-height:100vh;display:flex;flex-direction:column}
+header{background:var(--navy);color:#fff;border-bottom:5px solid var(--yel)}
+.hd{max-width:1060px;margin:auto;padding:14px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hd img{height:64px;width:auto}
+.hd h1{margin:0;font-size:1.2rem;color:var(--cyan)}
+.pita{display:inline-block;background:var(--yel);color:var(--navy);font-weight:800;font-size:.75rem;padding:2px 12px;border-radius:4px;margin-top:4px}
+.hd nav{margin-left:auto}
+.hd nav a{background:var(--cyan);color:var(--navy);font-weight:700;text-decoration:none;padding:8px 18px;border-radius:20px;display:inline-block;min-height:40px;line-height:24px}
+.hd nav a:hover{background:var(--yel)}
+main{width:100%;max-width:1060px;margin:auto;padding:16px;flex:1}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px}
+.narrow{max-width:620px;margin:12px auto}
+h2{margin:0 0 8px;color:var(--head);line-height:1.35}
+.info{padding-left:20px;margin:10px 0 18px}
+.info li{margin-bottom:6px}
+label{display:block;font-weight:700;margin-bottom:6px}
+input[type=text]{width:100%;padding:12px 14px;font:inherit;font-size:16px;border:2px solid var(--bd);border-radius:10px;background:transparent;color:inherit;min-height:48px}
+input[type=text]:focus{outline:none;border-color:var(--cyan)}
+.err{color:#dc2626;font-size:.9rem;font-weight:600;min-height:1.5em;margin:4px 0}
+.btn{font:inherit;font-weight:800;border:2px solid transparent;padding:10px 18px;border-radius:24px;cursor:pointer;min-height:44px;touch-action:manipulation;transition:transform .1s,opacity .15s}
+.btn:active:not(:disabled){transform:scale(.98)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn-yel{background:var(--yel);color:var(--navy)}
+.btn-cyan{background:var(--cyan);color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--cyan)}
+.btn-line{background:transparent;color:inherit;border-color:var(--bd)}
+.btn-block{width:100%;padding:13px}
+.btn:focus-visible,.o:focus-visible,.num:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+
+.status-bar{position:sticky;top:8px;z-index:20;background:var(--navy);color:#fff;border:2px solid var(--yel);border-radius:12px;padding:10px 16px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;box-shadow:0 6px 18px rgba(2,32,80,.25)}
+.who{font-weight:700;overflow-wrap:anywhere}
+.who small{display:block;font-weight:500;color:var(--cyan)}
+.timer-box{background:rgba(255,211,0,.15);border:1px solid var(--yel);color:var(--yel);font-weight:800;font-size:1.05rem;padding:6px 14px;border-radius:8px;font-variant-numeric:tabular-nums}
+.timer-box.warn{background:rgba(220,38,38,.35);border-color:#f87171;color:#fecaca}
+
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px;align-items:start}
+@media(max-width:820px){.exam{grid-template-columns:minmax(0,1fr)}}
+.q-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--bd);padding-bottom:10px;margin-bottom:14px}
+.badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.no{display:inline-block;background:var(--navy);color:var(--yel);font-weight:800;border-radius:6px;padding:3px 12px}
+.badge-lvl{display:inline-block;background:rgba(0,214,216,.15);color:var(--head);border:1px solid var(--cyan);font-size:.78rem;font-weight:700;border-radius:6px;padding:2px 8px}
+.bab{font-size:.85rem;color:var(--mut);font-weight:600}
+.sizer{display:flex;align-items:center;gap:4px;font-size:.88rem}
+.sizer button{font:inherit;font-weight:700;background:transparent;color:inherit;border:1px solid var(--bd);border-radius:6px;cursor:pointer;padding:4px 12px;min-height:36px;touch-action:manipulation}
+.q-body{font-size:var(--qs,1.08rem);overflow-wrap:anywhere}
+.opts{margin-top:16px;font-size:var(--qs,1.08rem)}
+.o{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:10px 0;padding:12px 14px;border:2px solid var(--bd);border-radius:12px;background:transparent;color:inherit;font:inherit;cursor:pointer;transition:.15s;min-height:52px;touch-action:manipulation}
+.o .k{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;font-weight:800;font-size:.95rem}
+.o:hover:not(:disabled){border-color:var(--cyan)}
+.o:disabled{cursor:default}
+.o.sel{border-color:var(--cyan);background:rgba(0,214,216,.18);font-weight:700}
+.o.sel .k{background:var(--cyan);color:var(--navy)}
+.o.ok{background:#16a34a;color:#fff;border-color:#16a34a}
+.o.no2{background:#dc2626;color:#fff;border-color:#dc2626}
+.o.ok .k,.o.no2 .k{background:#fff;color:var(--navy);border-color:#fff}
+.tag{margin-left:auto;font-size:.8rem;font-weight:700;padding-left:8px;white-space:nowrap}
+.nav-row{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:20px}
+.btn-doubt{background:transparent;color:inherit;border-color:#f59e0b}
+.btn-doubt.on{background:#f59e0b;color:#1c1300}
+
+.side h3{margin:0 0 10px;font-size:1rem;color:var(--head)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+@media(max-width:820px){.grid{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:420px){.grid{grid-template-columns:repeat(5,1fr)}}
+.num{font:inherit;font-weight:700;min-height:42px;border-radius:8px;border:2px solid var(--bd);background:transparent;color:inherit;cursor:pointer;touch-action:manipulation}
+.num.done{background:#16a34a;border-color:#16a34a;color:#fff}
+.num.doubt{background:#f59e0b;border-color:#f59e0b;color:#1c1300}
+.num.wrong{background:#dc2626;border-color:#dc2626;color:#fff}
+.num.cur{box-shadow:0 0 0 3px var(--cyan)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;margin:12px 0 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;border:2px solid var(--bd);vertical-align:-1px}
+
+.bahas{margin-top:20px;border-top:2px dashed var(--bd);padding-top:14px}
+.bahas h4{display:inline-block;margin:0;color:var(--navy);background:var(--yel);padding:4px 14px;border-radius:18px}
+.verdict{font-weight:800;margin-bottom:8px}
+ol.s{list-style:none;padding:0;margin:12px 0 0;counter-reset:s}
+ol.s li{counter-increment:s;position:relative;padding:10px 12px 10px 46px;margin-bottom:8px;background:rgba(0,214,216,.1);border-radius:8px}
+ol.s li:before{content:counter(s);position:absolute;left:10px;top:10px;width:26px;height:26px;border-radius:50%;background:var(--cyan);color:var(--navy);font-weight:800;text-align:center;line-height:26px}
+.m{display:block;margin-top:4px;font-family:Cambria,Georgia,'Times New Roman',serif;font-size:1.06rem}
+.ans{background:var(--navy);color:var(--yel);padding:10px 14px;border-radius:8px;font-weight:700;margin-top:10px}
+
+/* Komponen Rumus & Pecahan Lintas Perangkat (HP, Laptop, Chromebook, iPad) */
+.mx{display:inline-flex;align-items:center;vertical-align:middle;gap:2px;margin:0 2px}
+.mx .w{font-weight:600}
+.f{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;margin:0 2px;font-size:.92em}
+.f i{font-style:normal;border-bottom:1.6px solid currentColor;padding:0 3px 1px}
+.f b{font-weight:600;padding:1px 3px 0}
+.op{padding:0 2px;font-weight:600}
+
+.center{text-align:center}
+.nama-hasil{font-size:1.4rem;font-weight:800;overflow-wrap:anywhere}
+.score{width:170px;height:170px;margin:16px auto;border-radius:50%;background:var(--navy);border:8px solid var(--yel);display:flex;flex-direction:column;justify-content:center;color:#fff}
+.score b{font-size:3.4rem;line-height:1;color:var(--yel)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+@media(max-width:480px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stats div{border:1px solid var(--bd);border-radius:10px;padding:8px;font-size:.82rem}
+.stats b{display:block;font-size:1.3rem}
+.motiv{background:rgba(255,211,0,.18);border:2px solid var(--yel);border-radius:12px;padding:14px 16px;margin:16px 0}
+.motiv h3{margin:0 0 4px;font-size:1.15rem}
+.motiv p{margin:6px 0}
+.rinci{text-align:left;margin:16px 0}
+.row{margin-bottom:10px;font-size:.92rem}
+.row span{display:flex;justify-content:space-between;gap:8px}
+.bar{height:10px;border-radius:8px;background:var(--bd);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--cyan)}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+
+.modal{position:fixed;inset:0;z-index:50;background:rgba(2,10,30,.65);display:grid;place-items:center;padding:16px}
+.modal .card{max-width:430px;width:100%;text-align:center;max-height:90vh;overflow:auto}
+footer{text-align:center;padding:20px;color:var(--cyan);background:var(--navy);margin-top:36px}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <img src="logo.png" alt="Logo VisualMath.Lim">
+    <div>
+      <h1>VisualMath.Lim - Ruang Belajar Kelas 6</h1>
+      <span class="pita">BIMBINGAN BELAJAR - MATH MASTERY</span>
+    </div>
+    <nav><a href="index.html">🏠 Home</a></nav>
+  </div>
+</header>
+
+<main>
+  <!-- LAYAR 1: IDENTITAS -->
+  <section id="scrStart" class="card narrow" hidden>
+    <h2>Prediksi UAS - Paket 3<br>Matematika Kelas 6 (Kurikulum Merdeka)</h2>
+    <ul class="info">
+      <li><b>30 soal</b> pilihan ganda, waktu <b>60 menit</b></li>
+      <li><b>Bab 1:</b> Pecahan dan Desimal (Nomor 1–18)</li>
+      <li><b>Bab 2:</b> Rasio dan Perbandingan (Nomor 19–30)</li>
+      <li>Gunakan tombol <b>Ragu-ragu</b> untuk menandai soal yang ingin diperiksa lagi</li>
+      <li>Nilai akhir dan <b>pembahasan lengkap</b> muncul setelah ujian selesai</li>
+    </ul>
+    <form id="formStart" novalidate>
+      <label for="inpName">Nama Lengkap</label>
+      <input type="text" id="inpName" maxlength="50" autocomplete="off" placeholder="Tulis namamu di sini">
+      <div class="err" id="errName" role="alert"></div>
+      <button type="submit" class="btn btn-yel btn-block">▶ Mulai Ujian</button>
+    </form>
+  </section>
+
+  <!-- LAYAR 2: UJIAN & PEMBAHASAN -->
+  <section id="scrExam" hidden>
+    <div class="status-bar">
+      <div class="who"><span id="whoName"></span><small id="progTxt"></small></div>
+      <div class="timer-box" id="timerBox"></div>
+      <button type="button" class="btn btn-yel" id="btnTop"></button>
+    </div>
+    <div class="exam">
+      <div class="card">
+        <div class="q-head">
+          <div class="badges">
+            <span class="no" id="qNo"></span>
+            <span class="badge-lvl" id="qLvl"></span>
+            <span class="bab" id="qBab"></span>
+          </div>
+          <div class="sizer">Huruf:
+            <button type="button" data-size="-1" aria-label="Perkecil huruf">A−</button>
+            <button type="button" data-size="1" aria-label="Perbesar huruf">A+</button>
+          </div>
+        </div>
+        <div class="q-body" id="qBody"></div>
+        <div class="opts" id="qOpts"></div>
+        <div class="bahas" id="qBahas" hidden></div>
+        <div class="nav-row">
+          <button type="button" class="btn btn-navy" id="btnPrev">◀ Sebelumnya</button>
+          <button type="button" class="btn btn-doubt" id="btnDoubt">Ragu-ragu</button>
+          <button type="button" class="btn btn-cyan" id="btnNext"></button>
+        </div>
+      </div>
+      <aside class="card side">
+        <h3>Nomor Soal</h3>
+        <div class="grid" id="grid"></div>
+        <div class="legend" id="legend"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LAYAR 3: HASIL -->
+  <section id="scrResult" class="card narrow center" hidden>
+    <h2>Hasil Ujian</h2>
+    <div class="nama-hasil" id="resName"></div>
+    <div class="bab" id="resInfo"></div>
+    <div class="score"><span>Nilai</span><b id="resScore"></b></div>
+    <div class="stats">
+      <div><b id="resBenar"></b>Benar</div>
+      <div><b id="resSalah"></b>Salah</div>
+      <div><b id="resKosong"></b>Kosong</div>
+      <div><b id="resWaktu"></b>Waktu dipakai</div>
+    </div>
+    <div class="motiv" id="resMotiv"></div>
+    <div class="rinci" id="resBab"></div>
+    <div class="actions">
+      <button type="button" class="btn btn-yel" id="btnReview">📖 Lihat Pembahasan</button>
+      <button type="button" class="btn btn-line" id="btnReset">🔄 Ulangi / Peserta Baru</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="card">
+    <h2 id="mTitle"></h2>
+    <p id="mText"></p>
+    <div class="actions">
+      <button type="button" class="btn btn-line" id="mNo"></button>
+      <button type="button" class="btn btn-yel" id="mYes"></button>
+    </div>
+  </div>
+</div>
+
+<footer>© Bimbel VisualMath.Lim – Math Mastery</footer>
+
+<script>
+const F = s => s
+  .replace(/\{([^{};|]+);([^{}|]+)\|([^{}|]+)\}/g, (_, w, a, b) =>
+    `<span class="mx"><span class="w">${w}</span><span class="f"><i>${a}</i><b>${b}</b></span></span>`)
+  .replace(/\{([^{}|]+)\|([^{}|]+)\}/g, (_, a, b) =>
+    `<span class="f"><i>${a}</i><b>${b}</b></span>`);
+
+/* Format: [level, soal, [pilihan], indeks kunci (0=A), [langkah "Judul::Isi"]] */
+const PG = [
+  // BAB 1: PECAHAN DAN DESIMAL (1 - 18)
+  ["L1 · Langsung", "Hasil dari 15 <span class='op'>×</span> {2|5} adalah ...",
+    ["{27|5}", "{1|7}", "6", "{7|12}"], 2,
+    ["Kalikan bilangan bulat dengan pembilang::15 × {2|5} = {15 × 2|5} = {30|5}",
+     "Sederhanakan pecahan::{30|5} = 30 : 5 = 6"]],
+
+  ["L1 · Langsung", "Hasil dari {5|9} <span class='op'>×</span> 6 adalah ...",
+    ["{3;1|3}", "{55|4}", "{10|45}", "{2;2|3}"], 0,
+    ["Kalikan pembilang dengan bilangan bulat::{5|9} × 6 = {5 × 6|9} = {30|9}",
+     "Sederhanakan menjadi pecahan campuran::{30 : 3|9 : 3} = {10|3} = {3;1|3}"]],
+
+  ["L1 · Langsung", "Hasil dari {2|9} <span class='op'>×</span> {3|4} adalah ...",
+    ["{5|13}", "{8|27}", "{1|3}", "{1|6}"], 3,
+    ["Kalikan pembilang dengan pembilang dan penyebut dengan penyebut::{2|9} × {3|4} = {2 × 3|9 × 4} = {6|36}",
+     "Sederhanakan dengan membagi 6::{6 : 6|36 : 6} = {1|6}"]],
+
+  ["L2 · Cerita", "Bu Heni memiliki usaha roti rumahan di dekat pasar. Pagi ini ia membuat 7 loyang adonan, dan setiap loyang memerlukan {3|4} kg tepung terigu. Seluruh adonan itu dibagi untuk dua jenis roti: {4|7} bagian dari seluruh tepung dipakai untuk roti manis dan sisanya untuk roti tawar. Berapa kilogram tepung terigu yang dipakai untuk membuat roti manis?",
+    ["{5;1|4} kg", "3 kg", "{3|7} kg", "{2;1|4} kg"], 1,
+    ["Hitung total tepung terigu untuk 7 loyang::7 × {3|4} = {21|4} = {5;1|4} kg",
+     "Hitung tepung untuk roti manis ({4|7} bagian)::{4|7} × {21|4} = {84|28} = 3 kg"]],
+
+  ["L2 · Langsung", "Hasil dari {3|10} <span class='op'>×</span> {2;1|2} adalah ...",
+    ["{3|25}", "{2|45}", "{3|4}", "{3|5}"], 2,
+    ["Ubah pecahan campuran menjadi pecahan biasa::{2;1|2} = {(2 × 2) + 1|2} = {5|2}",
+     "Kalikan dan sederhanakan::{3|10} × {5|2} = {15|20} = {3|4}"]],
+
+  ["L3 · HOTS", "Pak Danu adalah pengrajin pagar besi. Ia memiliki kawat besi sepanjang 12 m. Pertama, ia memotong {5|12} bagian dari seluruh kawat untuk membuat rangka pintu pagar. Kemudian, dari kawat yang masih tersisa, ia memotong {3|7} bagiannya untuk membuat pegangan pagar. Sisa kawat dipotong menjadi potongan-potongan kecil yang sama panjang, yaitu {2|3} m setiap potong, untuk dijadikan pengait. Berapa banyak potongan pengait yang diperoleh?",
+    ["4 potong", "3 potong", "9 potong", "6 potong"], 3,
+    ["Hitung kawat untuk rangka pintu & sisa pertama::Rangka pintu = {5|12} × 12 = 5 m → Sisa pertama = 12 − 5 = 7 m",
+     "Hitung kawat untuk pegangan & sisa kedua::Pegangan = {3|7} × 7 = 3 m → Sisa kedua = 7 − 3 = 4 m",
+     "Hitung banyaknya potongan pengait::4 : {2|3} = 4 × {3|2} = {12|2} = 6 potong"]],
+
+  ["L1 · Langsung", "Hasil dari {8|9} <span class='op'>:</span> 4 adalah ...",
+    ["{2|9}", "{32|9}", "{9|2}", "{4|9}"], 0,
+    ["Ubah pembagian menjadi perkalian kebalikan::{8|9} : 4 = {8|9} × {1|4} = {8|36}",
+     "Sederhanakan dengan membagi 4::{8 : 4|36 : 4} = {2|9}"]],
+
+  ["L1 · Langsung", "Hasil dari 9 <span class='op'>:</span> {3|5} adalah ...",
+    ["{27|5}", "15", "{1|15}", "45"], 1,
+    ["Kalikan 9 dengan kebalikan {3|5} yaitu {5|3}::9 × {5|3} = {45|3}",
+     "Sederhanakan::{45|3} = 45 : 3 = 15"]],
+
+  ["L2 · Langsung", "Hasil dari {7|10} <span class='op'>:</span> {14|15} adalah ...",
+    ["{49|75}", "{1;1|3}", "{2|3}", "{3|4}"], 3,
+    ["Kalikan pecahan pertama dengan kebalikan pecahan kedua::{7|10} × {15|14} = {105|140}",
+     "Sederhanakan dengan membagi 35::{105 : 35|140 : 35} = {3|4}"]],
+
+  ["L2 · Cerita", "Pak Surya adalah pedagang gula pasir di pasar tradisional. Hari ini ia memiliki 10 kg gula pasir yang akan dijual eceran. Agar mudah dibawa pembeli, gula itu dimasukkan ke dalam plastik-plastik kecil, dan setiap plastik diisi tepat {5|6} kg gula. Seluruh gula dimasukkan sampai habis tanpa sisa. Berapa banyak plastik yang diperlukan Pak Surya?",
+    ["{8;1|3} plastik", "{1;1|2} plastik", "12 plastik", "15 plastik"], 2,
+    ["Susun kalimat matematika pembagian::10 : {5|6}",
+     "Hitung banyaknya plastik::10 × {6|5} = {60|5} = 12 plastik"]],
+
+  ["L2 · Langsung", "Hasil dari {4|7} <span class='op'>:</span> {2;2|3} adalah ...",
+    ["{111|21}", "{3|14}", "{8|21}", "{4|7}"], 1,
+    ["Ubah pecahan campuran menjadi pecahan biasa::{2;2|3} = {(2 × 3) + 2|3} = {8|3}",
+     "Lakukan pembagian pecahan::{4|7} : {8|3} = {4|7} × {3|8} = {12|56}",
+     "Sederhanakan dengan membagi 4::{12 : 4|56 : 4} = {3|14}"]],
+
+  ["L3 · HOTS", "Bu Mira membuat sirup markisa untuk dijual di acara bazar sekolah. Ia berhasil membuat {5;1|4} liter sirup. Sirup itu dituang ke dalam botol-botol kecil, dan setiap botol berisi {3|10} liter. Hanya botol yang terisi penuh yang akan dijual, dengan harga Rp8.000 untuk setiap botol. Jika semua botol yang terisi penuh terjual, berapa rupiah uang yang diterima Bu Mira?",
+    ["Rp136.000", "Rp140.000", "Rp128.000", "Rp120.000"], 0,
+    ["Hitung banyak botol yang dapat terisi::{5;1|4} : {3|10} = {21|4} × {10|3} = {210|12} = {17;1|2} botol → 17 botol terisi penuh",
+     "Hitung uang hasil penjualan 17 botol::17 × Rp8.000 = Rp136.000"]],
+
+  ["L1 · Langsung", "Pecahan {17|25} jika diubah menjadi desimal adalah ...",
+    ["0,17", "0,25", "0,86", "0,68"], 3,
+    ["Ubah penyebut menjadi 100 (kalikan 4)::{17 × 4|25 × 4} = {68|100}",
+     "Tulis dalam bentuk desimal::{68|100} = 0,68"]],
+
+  ["L1 · Langsung", "Bilangan desimal 0,72 jika diubah menjadi pecahan paling sederhana adalah ...",
+    ["{72|10}", "{9|25}", "{18|25}", "{36|25}"], 2,
+    ["Ubah desimal menjadi pecahan perseratusan::0,72 = {72|100}",
+     "Sederhanakan dengan membagi 4::{72 : 4|100 : 4} = {18|25}"]],
+
+  ["L2 · Langsung", "Urutan bilangan 0,35; {2|5}; 0,04; {3|8} dari yang terkecil ke terbesar adalah ...",
+    ["0,04; 0,35; {2|5}; {3|8}", "0,04; 0,35; {3|8}; {2|5}", "{2|5}; {3|8}; 0,35; 0,04", "0,35; 0,04; {3|8}; {2|5}"], 1,
+    ["Ubah semua bilangan ke bentuk desimal::0,040; 0,350; {3|8} = 0,375; {2|5} = 0,400",
+     "Urutkan dari yang terkecil::0,04 < 0,35 < 0,375 ({3|8}) < 0,4 ({2|5})"]],
+
+  ["L2 · Cerita", "Dalam kegiatan jalan sehat, tiga siswa mencatat jarak yang mereka tempuh sebelum beristirahat. Ali menempuh jarak {1;2|5} km, Budi menempuh jarak 1,35 km, dan Cici menempuh jarak {1;3|8} km. Guru ingin memberi hadiah penyemangat kepada siswa yang menempuh jarak paling dekat. Siapakah siswa yang menempuh jarak paling dekat?",
+    ["Budi", "Ali", "Cici", "Ali dan Cici"], 0,
+    ["Ubah jarak tempuh ke desimal::Ali: {1;2|5} = 1,400 km; Budi: 1,350 km; Cici: {1;3|8} = 1,375 km",
+     "Bandingkan ketiga jarak tempuh::1,350 km (Budi) < 1,375 km (Cici) < 1,400 km (Ali) → Budi menempuh jarak paling dekat"]],
+
+  ["L2 · Langsung", "Pernyataan yang benar adalah ...",
+    ["{7|20} &gt; 0,35", "{7|20} &lt; 0,35", "{7|20} = 0,35", "{7|20} = 0,53"], 2,
+    ["Ubah pecahan {7|20} menjadi pecahan perseratusan::{7 × 5|20 × 5} = {35|100} = 0,35",
+     "Bandingkan nilainya::Ternyata {7|20} sama dengan 0,35"]],
+
+  ["L3 · HOTS", "Bu Retno membuat tiga jenis jus untuk acara arisan. Jus jeruk sebanyak {2|5} liter, jus apel sebanyak 0,45 liter, dan jus melon sebanyak {3|8} liter. Ketiga jus itu dituangkan ke dalam satu teko yang berkapasitas 1,5 liter. Bu Retno ingin mengetahui seberapa besar ruang kosong yang masih tersedia di dalam teko tersebut. Berapa liter ruang kosong di dalam teko?",
+    ["0,225 liter", "0,375 liter", "1,225 liter", "0,275 liter"], 3,
+    ["Ubah volume jus ke desimal::Jeruk: {2|5} = 0,400 L; Apel: 0,450 L; Melon: {3|8} = 0,375 L",
+     "Jumlahkan seluruh volume jus::0,400 + 0,450 + 0,375 = 1,225 liter",
+     "Hitung ruang kosong di teko::1,500 − 1,225 = 0,275 liter"]],
+
+  // BAB 2: RASIO (19 - 30)
+  ["L1 · Langsung", "Di meja guru terdapat 14 pulpen dan 10 pensil. Rasio banyak pulpen terhadap banyak pensil dalam bentuk paling sederhana adalah ...",
+    ["7 : 5", "5 : 7", "14 : 24", "10 : 14"], 0,
+    ["Tulis perbandingan awal::Pulpen : Pensil = 14 : 10",
+     "Sederhanakan dengan membagi kedua bilangan dengan FPB-nya (2)::(14 : 2) : (10 : 2) = 7 : 5"]],
+
+  ["L1 · Cerita", "Anto menyimpan bola-bola mainan di dalam sebuah kantong kain. Di dalam kantong itu terdapat 5 bola merah dan 7 bola hijau. Anto ingin mencatat perbandingan banyak bola merah terhadap seluruh bola yang ada di dalam kantong. Rasio banyak bola merah terhadap seluruh bola dalam kantong adalah ...",
+    ["5 : 7", "5 : 12", "7 : 12", "12 : 5"], 1,
+    ["Hitung seluruh bola dalam kantong::5 (merah) + 7 (hijau) = 12 bola",
+     "Tuliskan rasio bola merah terhadap seluruh bola::5 : 12"]],
+
+  ["L1 · Langsung", "Rasio yang senilai dengan 5 : 6 adalah ...",
+    ["10 : 18", "15 : 21", "6 : 5", "15 : 18"], 3,
+    ["Kalikan kedua suku rasio dengan bilangan yang sama (misal dikali 3)::(5 × 3) : (6 × 3) = 15 : 18"]],
+
+  ["L2 · Langsung", "Jika 4 : 9 = <i>n</i> : 45, maka nilai <i>n</i> adalah ...",
+    ["16", "18", "20", "25"], 2,
+    ["Cari faktor pengali dari 9 ke 45::45 : 9 = 5 (dikalikan 5)",
+     "Kalikan suku pertama (4) dengan 5::n = 4 × 5 = 20"]],
+
+  ["L2 · Cerita", "Pak Hendra memiliki usaha fotokopi di dekat sekolah. Mesin fotokopi miliknya dapat menyalin 90 lembar kertas dalam waktu 6 menit dengan kecepatan yang tetap. Pagi ini seorang guru memesan salinan soal ujian, dan Pak Hendra menjalankan mesin itu selama 10 menit tanpa berhenti. Berapa lembar kertas yang dapat disalin mesin itu dalam 10 menit?",
+    ["150 lembar", "120 lembar", "100 lembar", "180 lembar"], 0,
+    ["Hitung kecepatan menyalin per menit::90 lembar : 6 menit = 15 lembar/menit",
+     "Hitung jumlah lembar dalam 10 menit::15 × 10 = 150 lembar"]],
+
+  ["L2 · Cerita", "Perpustakaan kelas 6 menerima sumbangan buku dari para wali murid. Perbandingan banyak buku cerita dan banyak buku pelajaran yang disumbangkan adalah 5 : 3. Jumlah seluruh buku yang disumbangkan adalah 96 buah. Buku-buku itu akan disusun di rak yang berbeda sesuai jenisnya. Berapa banyak buku pelajaran yang disumbangkan?",
+    ["60 buku", "36 buku", "24 buku", "32 buku"], 1,
+    ["Jumlahkan angka perbandingan::5 + 3 = 8 bagian",
+     "Hitung nilai 1 bagian::96 : 8 = 12 buku",
+     "Hitung banyak buku pelajaran (3 bagian)::3 × 12 = 36 buku"]],
+
+  ["L2 · Cerita", "Sebuah keluarga mengadakan syukuran di rumah dan mengundang 75 tamu. Panitia mencatat bahwa perbandingan banyak tamu anak-anak terhadap seluruh tamu adalah 2 : 5. Panitia ingin menyiapkan makanan khusus untuk tamu dewasa sehingga perlu mengetahui jumlah tamu dewasa. Berapa banyak tamu dewasa yang diundang?",
+    ["30 orang", "35 orang", "15 orang", "45 orang"], 3,
+    ["Hitung banyak tamu anak-anak::{2|5} × 75 = 30 orang",
+     "Hitung banyak tamu dewasa::75 − 30 = 45 orang"]],
+
+  ["L1 · Langsung", "Rasio 15 menit terhadap 3 jam dalam bentuk paling sederhana adalah ...",
+    ["1 : 5", "12 : 1", "1 : 12", "5 : 1"], 2,
+    ["Samakan satuan waktu ke menit::3 jam = 3 × 60 = 180 menit",
+     "Sederhanakan perbandingan 15 : 180::(15 : 15) : (180 : 15) = 1 : 12"]],
+
+  ["L2 · Cerita", "Pada hari Minggu, Rani mengerjakan pekerjaan rumah dan membaca buku di teras. Ia mengerjakan PR selama 1 jam 20 menit, kemudian membaca buku cerita selama 40 menit. Ayah Rani ingin mengetahui seberapa besar bagian waktu membaca dibandingkan seluruh waktu kegiatan Rani (mengerjakan PR dan membaca). Rasio durasi membaca terhadap seluruh waktu kegiatan Rani adalah ...",
+    ["1 : 3", "1 : 2", "2 : 1", "3 : 1"], 0,
+    ["Ubah durasi PR ke menit & hitung total waktu::PR = 60 + 20 = 80 menit → Total = 80 + 40 = 120 menit",
+     "Sederhanakan rasio membaca terhadap total (40 : 120)::(40 : 40) : (120 : 40) = 1 : 3"]],
+
+  ["L3 · HOTS", "Umur Pak Gunawan dan umur anaknya, Raka, memiliki perbandingan 7 : 2. Selisih umur mereka adalah 35 tahun. Raka ingin mengetahui umurnya pada saat ulang tahun keluarga lima tahun lagi. Berapa umur Raka lima tahun lagi?",
+    ["14 tahun", "19 tahun", "24 tahun", "49 tahun"], 1,
+    ["Cari selisih bagian & nilai 1 bagian::Selisih bagian = 7 − 2 = 5 bagian = 35 tahun → 1 bagian = 35 : 5 = 7 tahun",
+     "Hitung umur Raka sekarang (2 bagian)::2 × 7 = 14 tahun",
+     "Hitung umur Raka 5 tahun lagi::14 + 5 = 19 tahun"]],
+
+  ["L3 · HOTS", "Pak Rudi mengendarai motor dan Bu Tika mengendarai mobil menuju kota yang sama sejauh 280 km. Motor Pak Rudi menghabiskan 2 liter bensin untuk menempuh 70 km, sedangkan mobil Bu Tika menghabiskan 5 liter bensin untuk menempuh 100 km. Kedua kendaraan itu dianggap memakai bensin dengan perbandingan yang tetap sepanjang perjalanan. Berapa liter selisih bensin yang dipakai kedua kendaraan itu untuk menempuh 280 km?",
+    ["4 liter", "8 liter", "14 liter", "6 liter"], 3,
+    ["Hitung bensin motor Pak Rudi untuk 280 km::280 : 70 = 4 kali lipat → 4 × 2 = 8 liter",
+     "Hitung bensin mobil Bu Tika untuk 280 km::280 : 100 = 2,8 kali lipat → 2,8 × 5 = 14 liter",
+     "Hitung selisih bensin keduanya::14 − 8 = 6 liter"]],
+
+  ["L3 · HOTS", "Sebuah stasiun radio menyiarkan acara siang hari selama 3 jam. Perbandingan durasi lagu terhadap durasi berita dan iklan dalam acara itu adalah 7 : 2. Karena ada kabar penting, penyiar memindahkan 10 menit durasi lagu menjadi durasi berita, sehingga durasi seluruh acara tetap 3 jam. Rasio durasi lagu terhadap durasi berita dan iklan yang baru, dalam bentuk paling sederhana, adalah ...",
+    ["7 : 2", "14 : 5", "13 : 5", "13 : 4"], 2,
+    ["Ubah durasi acara ke menit & cari nilai 1 bagian::3 jam = 180 menit → 1 bagian = 180 : (7 + 2) = 20 menit",
+     "Hitung durasi awal lagu dan berita & iklan::Lagu = 7 × 20 = 140 menit; Berita & iklan = 2 × 20 = 40 menit",
+     "Hitung durasi baru setelah dipindah 10 menit & sederhanakan rasionya::Lagu baru = 140 − 10 = 130 menit; Berita & iklan baru = 40 + 10 = 50 menit → 130 : 50 = 13 : 5"]]
+];
+
+/* Rentang nomor tiap bab (indeks mulai dari 0) */
+const BAB = [
+  { nama: "Bab 1 - Pecahan dan Desimal", dari: 0, sampai: 17 },
+  { nama: "Bab 2 - Rasio", dari: 18, sampai: 29 }
+];
+
+const L = "ABCD";
+const TOTAL = PG.length;
+const DURASI = 60 * 60; // detik
+const KEY = "vml-cbt-uas-paket3-kls6";
+const $ = id => document.getElementById(id);
+
+let state = null;
+let timerId = null;
+let fontSize = 1.08;
+
+function newState(name) {
+  return {
+    name, answers: Array(TOTAL).fill(null), doubt: Array(TOTAL).fill(false),
+    cur: 0, end: Date.now() + DURASI * 1000, done: false, used: 0, timeUp: false
+  };
+}
+
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+}
+function load() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    if (s && typeof s.name === "string" && Array.isArray(s.answers) &&
+        s.answers.length === TOTAL && Array.isArray(s.doubt)) return s;
+  } catch (e) {}
+  return null;
+}
+function clearSave() {
+  try { localStorage.removeItem(KEY); } catch (e) {}
+}
+
+function show(id) {
+  ["scrStart", "scrExam", "scrResult"].forEach(s => $(s).hidden = s !== id);
+  window.scrollTo(0, 0);
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+const timeLeft = () => Math.max(0, Math.ceil((state.end - Date.now()) / 1000));
+const emptyList = () => state.answers.map((v, i) => v === null ? i + 1 : null).filter(Boolean);
+const babOf = i => BAB.find(b => i >= b.dari && i <= b.sampai).nama;
+
+/* ---------- Modal ---------- */
+let onYes = null;
+function ask(title, text, yesLabel, noLabel, action) {
+  $("mTitle").textContent = title;
+  $("mText").textContent = text;
+  $("mYes").textContent = yesLabel;
+  $("mNo").textContent = noLabel || "";
+  $("mNo").hidden = !noLabel;
+  onYes = action || null;
+  $("modal").hidden = false;
+  $("mYes").focus();
+}
+function closeModal() { $("modal").hidden = true; onYes = null; }
+
+/* ---------- Ujian ---------- */
+function startTimer() {
+  clearInterval(timerId);
+  tick();
+  if (!state.done) timerId = setInterval(tick, 500);
+}
+function tick() {
+  if (state.done) return;
+  const left = timeLeft();
+  $("timerBox").textContent = `⏱️ ${formatTime(left)}`;
+  $("timerBox").classList.toggle("warn", left <= 300);
+  if (left <= 0) finish(true);
+}
+
+function renderSteps(st) {
+  return `<ol class="s">${st.map(item => {
+    const idx = item.indexOf("::");
+    const title = idx >= 0 ? item.slice(0, idx) : "Langkah";
+    const body = idx >= 0 ? item.slice(idx + 2) : item;
+    return `<li><b>${F(title)}</b><span class="m">${F(body)}</span></li>`;
+  }).join("")}</ol>`;
+}
+
+function renderQuestion() {
+  const i = state.cur;
+  const [lvl, q, opts, key, steps] = PG[i];
+  const picked = state.answers[i];
+  const done = state.done;
+
+  $("qNo").textContent = `Soal ${i + 1} / ${TOTAL}`;
+  $("qLvl").textContent = lvl;
+  $("qBab").textContent = babOf(i);
+  $("qBody").innerHTML = F(q);
+  $("qOpts").innerHTML = opts.map((t, k) => {
+    let cls = "", tag = "";
+    if (!done && k === picked) cls = "sel";
+    if (done && k === key) { cls = "ok"; tag = k === picked ? "✔ Jawabanmu" : "✔ Kunci"; }
+    else if (done && k === picked) { cls = "no2"; tag = "✘ Jawabanmu"; }
+    return `<button type="button" class="o ${cls}" data-k="${k}" aria-pressed="${k === picked}" ${done ? "disabled" : ""}>
+      <span class="k">${L[k]}</span><span>${F(t)}</span><span class="tag">${tag}</span></button>`;
+  }).join("");
+
+  $("qBahas").hidden = !done;
+  $("qBahas").innerHTML = done ? `
+    <div class="verdict">${picked === null ? "⚪ Soal ini tidak dijawab." : picked === key ? "✅ Jawabanmu benar!" : "❌ Jawabanmu belum tepat."}</div>
+    <h4>Pembahasan</h4>
+    ${renderSteps(steps)}
+    <div class="ans">Kunci Jawaban: ${L[key]}. ${F(opts[key])}</div>` : "";
+
+  $("btnPrev").disabled = i === 0;
+  $("btnDoubt").hidden = done;
+  $("btnDoubt").classList.toggle("on", state.doubt[i]);
+  $("btnDoubt").textContent = state.doubt[i] ? "✓ Ragu-ragu" : "Ragu-ragu";
+  const last = i === TOTAL - 1;
+  $("btnNext").textContent = !last ? "Selanjutnya ▶" : done ? "Lihat Nilai" : "Selesai ✔";
+  renderGrid();
+}
+
+function renderGrid() {
+  $("grid").innerHTML = PG.map((p, i) => {
+    let cls = "";
+    const a = state.answers[i];
+    if (state.done) cls = a === p[3] ? "done" : a === null ? "" : "wrong";
+    else if (state.doubt[i]) cls = "doubt";
+    else if (a !== null) cls = "done";
+    if (i === state.cur) cls += " cur";
+    const status = state.done
+      ? (a === p[3] ? "benar" : a === null ? "kosong" : "salah")
+      : (state.doubt[i] ? "ragu-ragu" : a === null ? "belum dijawab" : "sudah dijawab");
+    return `<button type="button" class="num ${cls}" data-i="${i}" aria-label="Soal ${i + 1}, ${status}">${i + 1}</button>`;
+  }).join("");
+
+  const item = (color, text) => `<span><i style="${color ? `background:${color};border-color:${color}` : ""}"></i>${text}</span>`;
+  $("legend").innerHTML = state.done
+    ? item("#16a34a", "Benar") + item("#dc2626", "Salah") + item("", "Kosong")
+    : item("#16a34a", "Dijawab") + item("#f59e0b", "Ragu-ragu") + item("", "Belum");
+  $("progTxt").textContent = state.done
+    ? "Mode Pembahasan"
+    : `Terjawab: ${TOTAL - emptyList().length} / ${TOTAL} soal`;
+}
+
+function openExam() {
+  $("whoName").textContent = `👤 ${state.name}`;
+  $("timerBox").hidden = state.done;
+  $("btnTop").textContent = state.done ? "Lihat Nilai" : "Selesai Ujian";
+  show("scrExam");
+  renderQuestion();
+}
+
+function goTo(i) {
+  state.cur = Math.min(TOTAL - 1, Math.max(0, i));
+  save();
+  renderQuestion();
+}
+
+function requestFinish() {
+  if (state.done) return showResult();
+  const missing = emptyList();
+  if (missing.length) {
+    ask("Belum Selesai", `Masih ada ${missing.length} soal yang belum dijawab: nomor ${missing.join(", ")}.`,
+      "Kerjakan Sekarang", "", () => goTo(missing[0] - 1));
+    return;
+  }
+  const doubts = state.doubt.filter(Boolean).length;
+  ask("Selesaikan Ujian?",
+    (doubts ? `Kamu masih menandai ${doubts} soal ragu-ragu. ` : "") +
+    "Setelah selesai, jawaban tidak bisa diubah lagi.",
+    "Ya, Selesai", "Periksa Lagi", () => finish(false));
+}
+
+function finish(timeUp) {
+  if (state.done) return;
+  state.done = true;
+  state.timeUp = timeUp;
+  state.used = timeUp ? DURASI : DURASI - timeLeft();
+  state.cur = 0;
+  clearInterval(timerId);
+  closeModal();
+  save();
+  showResult();
+}
+
+/* ---------- Hasil ---------- */
+function motivation(score) {
+  if (score === 100) return ["🏆 Sempurna!", "Luar biasa, semua jawabanmu benar. Ketelitian dan kerja kerasmu membuahkan hasil. Pertahankan, ya!"];
+  if (score >= 85) return ["🌟 Hebat Sekali!", "Pemahamanmu sudah sangat baik. Pelajari soal yang masih keliru, nilaimu bisa lebih tinggi lagi!"];
+  if (score >= 70) return ["👍 Bagus!", "Kamu sudah di jalur yang tepat. Sedikit latihan lagi dan lebih teliti, pasti makin mantap."];
+  if (score >= 50) return ["💪 Ayo, Terus Berlatih!", "Usahamu sudah baik. Baca pembahasannya pelan-pelan, lalu coba kerjakan lagi. Kamu pasti bisa!"];
+  return ["🌱 Jangan Menyerah!", "Setiap kesalahan adalah kesempatan untuk belajar. Pelajari pembahasan satu per satu dan minta bantuan guru atau orang tua. Sedikit demi sedikit kamu akan makin pintar!"];
+}
+
+function showResult() {
+  closeModal();
+  const benar = state.answers.filter((a, i) => a === PG[i][3]).length;
+  const kosong = emptyList().length;
+  const score = Math.round(benar / TOTAL * 100);
+
+  $("resName").textContent = state.name;
+  $("resInfo").textContent = state.timeUp ? "⏰ Waktu 60 menit telah habis" : "Prediksi UAS Paket 3 • Matematika Kelas 6";
+  $("resScore").textContent = score;
+  $("resBenar").textContent = benar;
+  $("resSalah").textContent = TOTAL - benar - kosong;
+  $("resKosong").textContent = kosong;
+  $("resWaktu").textContent = formatTime(state.used);
+
+  const hasil = BAB.map(b => {
+    let ok = 0;
+    for (let i = b.dari; i <= b.sampai; i++) if (state.answers[i] === PG[i][3]) ok++;
+    const n = b.sampai - b.dari + 1;
+    return { nama: b.nama, ok, n, persen: ok / n * 100 };
+  });
+  $("resBab").innerHTML = "<b>Hasil per Bab</b>" + hasil.map(h => `
+    <div class="row"><span>${h.nama}<b>${h.ok} / ${h.n}</b></span>
+    <div class="bar"><i style="width:${h.persen}%"></i></div></div>`).join("");
+
+  const [judul, pesan] = motivation(score);
+  const lemah = hasil.reduce((a, b) => b.persen < a.persen ? b : a);
+  $("resMotiv").innerHTML = `<h3></h3><p></p>`;
+  $("resMotiv").querySelector("h3").textContent = judul;
+  $("resMotiv").querySelector("p").textContent =
+    `${state.name}, ${pesan.charAt(0).toLowerCase() + pesan.slice(1)}` +
+    (score < 100 ? ` Fokus latihan berikutnya: ${lemah.nama}.` : "");
+  show("scrResult");
+}
+
+/* ---------- Event ---------- */
+$("formStart").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = $("inpName").value.trim().replace(/\s+/g, " ");
+  if (name.length < 2) {
+    $("errName").textContent = "Isi namamu dulu sebelum memulai ujian.";
+    $("inpName").focus();
+    return;
+  }
+  $("errName").textContent = "";
+  state = newState(name);
+  save();
+  openExam();
+  startTimer();
+});
+
+$("qOpts").addEventListener("click", e => {
+  const btn = e.target.closest("button.o");
+  if (!btn || state.done) return;
+  if (timeLeft() <= 0) return finish(true);
+  state.answers[state.cur] = Number(btn.dataset.k);
+  save();
+  renderQuestion();
+});
+
+$("grid").addEventListener("click", e => {
+  const btn = e.target.closest("button.num");
+  if (btn) {
+    goTo(Number(btn.dataset.i));
+    $("qNo").scrollIntoView({ block: "center" });
+  }
+});
+
+$("btnPrev").addEventListener("click", () => goTo(state.cur - 1));
+$("btnNext").addEventListener("click", () =>
+  state.cur === TOTAL - 1 ? requestFinish() : goTo(state.cur + 1));
+$("btnDoubt").addEventListener("click", () => {
+  state.doubt[state.cur] = !state.doubt[state.cur];
+  save();
+  renderQuestion();
+});
+$("btnTop").addEventListener("click", requestFinish);
+$("btnReview").addEventListener("click", openExam);
+$("btnReset").addEventListener("click", () =>
+  ask("Mulai dari Awal?", "Nilai dan pembahasan saat ini akan dihapus.", "Ya, Mulai Lagi", "Batal", () => {
+    clearSave();
+    state = null;
+    $("inpName").value = "";
+    show("scrStart");
+  }));
+
+$("mYes").addEventListener("click", () => {
+  const action = onYes;
+  closeModal();
+  if (action) action();
+});
+$("mNo").addEventListener("click", closeModal);
+
+document.querySelectorAll("[data-size]").forEach(b => b.addEventListener("click", () => {
+  fontSize = Math.min(1.5, Math.max(0.95, fontSize + Number(b.dataset.size) * 0.12));
+  document.documentElement.style.setProperty("--qs", fontSize + "rem");
+}));
+
+/* ---------- Mulai ---------- */
+state = load();
+if (!state) show("scrStart");
+else if (state.done) showResult();
+else { openExam(); startTimer(); }
+</script>
+</body>
+</html>
